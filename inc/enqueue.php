@@ -24,7 +24,7 @@
  * ================================================================
  */
 
-if ( ! defined( 'ABSPATH' ) ) {
+if (! defined('ABSPATH')) {
 	exit;
 }
 
@@ -33,8 +33,21 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * @return void
  */
-function mnco_enqueue_assets() {
-	$theme_version = wp_get_theme()->get( 'Version' );
+
+/**
+ * Enqueues the theme's front-end assets.
+ *
+ * @return void
+ */
+function mnco_enqueue_assets()
+{
+	$theme_version = wp_get_theme()->get('Version');
+
+	$main_css_path = get_template_directory() . '/assets/css/main.css';
+
+	$main_css_version = file_exists($main_css_path)
+		? filemtime($main_css_path)
+		: $theme_version;
 
 	wp_enqueue_style(
 		'mnco-style',
@@ -46,9 +59,9 @@ function mnco_enqueue_assets() {
 	wp_enqueue_style(
 		'mnco-main',
 		get_template_directory_uri() . '/assets/css/main.css',
-		array( 'mnco-style' ),
-		$theme_version
+		array('mnco-style'),
+		$main_css_version
 	);
 }
 
-add_action( 'wp_enqueue_scripts', 'mnco_enqueue_assets' );
+add_action('wp_enqueue_scripts', 'mnco_enqueue_assets');
