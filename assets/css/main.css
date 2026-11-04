@@ -131,3 +131,75 @@ a:focus-visible {
 	color: var(--color-charcoal-500);
 	text-decoration-color: var(--color-gold-500);
 }
+
+/* =========================================================
+   Site navigation
+   ========================================================= */
+
+.mnco-site {
+	min-height: 100vh;
+}
+
+.mnco-container {
+	width: 100%;
+	max-width: var(--wide-width);
+	margin-inline: auto;
+	padding-inline: var(--space-md);
+}
+
+.mnco-site-header {
+	width: 100%;
+}
+
+.mnco-header-inner {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-lg);
+	padding-block: var(--space-md);
+}
+
+.mnco-site-brand {
+	font-family: var(--font-heading);
+	font-size: var(--font-size-lg);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.mnco-nav-list {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: var(--space-lg);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.mnco-nav-list a {
+	font-size: var(--font-size-sm);
+	font-weight: var(--font-weight-medium);
+	text-decoration: none;
+}
+
+.mnco-nav-list a:hover,
+.mnco-nav-list a:focus-visible {
+	text-decoration: underline;
+	text-decoration-color: var(--color-accent);
+}
+
+.mnco-site-footer {
+	padding-block: var(--space-lg);
+}
+
+@media (max-width: 700px) {
+	.mnco-header-inner {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: var(--space-sm);
+	}
+
+	.mnco-nav-list {
+		gap: var(--space-md);
+	}
+}
