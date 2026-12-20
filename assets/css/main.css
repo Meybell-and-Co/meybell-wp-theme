@@ -312,3 +312,106 @@ a:focus-visible {
 		grid-row: 3;
 	}
 }
+
+/* =========================================================
+   8. Homepage — Editorial Charcoal Hero
+   ========================================================= */
+
+.mnco-hero {
+	background: var(--color-charcoal-900);
+	color: var(--color-cream-100);
+}
+
+.mnco-hero-inner {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: clamp(520px, 72vh, 850px);
+	padding-block: clamp(4rem, 8vw, 8rem);
+}
+
+/* Eyebrow */
+
+.mnco-hero-eyebrow {
+	margin: 0 0 var(--space-lg);
+	color: var(--color-cream-300);
+	font-family: var(--font-body);
+	font-size: var(--font-size-xs);
+	font-weight: var(--font-weight-semibold);
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+
+/* Headline */
+
+.mnco-hero-title {
+	max-width: 1050px;
+	margin: 0;
+	color: var(--color-cream-100);
+	font-family: var(--font-heading);
+	font-size: clamp(3.5rem, 6.5vw, 7.5rem);
+	font-weight: var(--font-weight-regular);
+	letter-spacing: -0.035em;
+	line-height: 1.04;
+	text-wrap: balance;
+}
+
+.mnco-hero-title em {
+	color: var(--color-gold-500);
+	font-weight: var(--font-weight-regular);
+}
+
+/* Supporting Copy & CTA */
+
+.mnco-hero-bottom {
+	display: flex;
+	align-items: flex-end;
+	justify-content: space-between;
+	gap: var(--space-xl);
+	margin-top: clamp(3rem, 6vw, 6rem);
+}
+
+.mnco-hero-description {
+	max-width: 460px;
+	margin: 0;
+	color: var(--color-cream-300);
+	font-size: var(--font-size-base);
+	line-height: 1.8;
+}
+
+.mnco-hero-link {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-sm);
+	padding-bottom: 0.5rem;
+	border-bottom: 1px solid var(--color-gold-700);
+	color: var(--color-gold-100);
+	font-size: var(--font-size-sm);
+	font-weight: var(--font-weight-semibold);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.mnco-hero-link:hover,
+.mnco-hero-link:focus-visible {
+	color: var(--color-white);
+}
+
+/* Responsive Hero */
+
+@media (max-width: 700px) {
+	.mnco-hero-inner {
+		min-height: auto;
+		padding-block: var(--space-xl);
+	}
+
+	.mnco-hero-title {
+		font-size: clamp(2.8rem, 10vw, 4.5rem);
+	}
+
+	.mnco-hero-bottom {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: var(--space-lg);
+	}
+}
