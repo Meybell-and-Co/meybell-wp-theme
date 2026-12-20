@@ -1,4 +1,5 @@
 <?php
+
 /**
  * ================================================================
  * Meybell Framework
@@ -24,7 +25,7 @@
  * ================================================================
  */
 
-if ( ! defined( 'ABSPATH' ) ) {
+if (! defined('ABSPATH')) {
 	exit;
 }
 
@@ -33,18 +34,16 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * @return void
  */
-function mnco_configure_editor() {
+function mnco_configure_editor()
+{
+	add_theme_support('editor-styles');
 
-	/**
- * Editor Styles
- *
- * Load the primary framework stylesheet inside
- * the Block Editor so content more closely reflects
- * the published experience.
- */
-	add_theme_support( 'editor-styles' );
-
-	add_editor_style( 'assets/css/main.css' );
+	add_editor_style(
+		array(
+			'assets/css/fonts.css',
+			'assets/css/main.css',
+		)
+	);
 }
 
-add_action( 'after_setup_theme', 'mnco_configure_editor' );
+add_action('after_setup_theme', 'mnco_configure_editor');

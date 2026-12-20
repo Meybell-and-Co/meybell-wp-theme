@@ -108,12 +108,7 @@ function mnco_theme_setup()
 	 * Add block editor support
 	 */
 	add_theme_support('wp-block-styles');
-	add_theme_support('editor-styles');
 
-	/*
-	Load the editor stylesheet.
-    */
-	add_editor_style('assets/css/editor.css');
 
 	/*
  	* Register the theme's navigation menu locations.

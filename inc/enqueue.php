@@ -43,7 +43,12 @@ function mnco_enqueue_assets()
 {
 	$theme_version = wp_get_theme()->get('Version');
 
-	$main_css_path = get_template_directory() . '/assets/css/main.css';
+	$fonts_css_path = get_template_directory() . '/assets/css/fonts.css';
+	$main_css_path  = get_template_directory() . '/assets/css/main.css';
+
+	$fonts_css_version = file_exists($fonts_css_path)
+		? filemtime($fonts_css_path)
+		: $theme_version;
 
 	$main_css_version = file_exists($main_css_path)
 		? filemtime($main_css_path)
@@ -57,9 +62,16 @@ function mnco_enqueue_assets()
 	);
 
 	wp_enqueue_style(
+		'mnco-fonts',
+		get_template_directory_uri() . '/assets/css/fonts.css',
+		array('mnco-style'),
+		$fonts_css_version
+	);
+
+	wp_enqueue_style(
 		'mnco-main',
 		get_template_directory_uri() . '/assets/css/main.css',
-		array('mnco-style'),
+		array('mnco-fonts'),
 		$main_css_version
 	);
 }
