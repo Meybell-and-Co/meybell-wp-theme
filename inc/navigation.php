@@ -37,8 +37,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 function mnco_register_navigation_menus() {
 	register_nav_menus(
 		array(
-			'primary' => __( 'Primary Navigation', 'meybell' ),
-			'footer'  => __( 'Footer Navigation', 'meybell' ),
+			'primary' => __( 'Primary Navigation', 'meybell-framework' ),
+			'footer'  => __( 'Footer Navigation', 'meybell-framework' ),
 		)
 	);
 }

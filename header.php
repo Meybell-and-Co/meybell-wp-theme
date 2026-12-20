@@ -43,7 +43,7 @@ $right_items = array_slice($primary_items, 2);
 	<?php wp_body_open(); ?>
 
 	<a class="mnco-skip-link screen-reader-text" href="#main-content">
-		<?php esc_html_e('Skip to content', 'meybell'); ?>
+		<?php esc_html_e('Skip to content', 'meybell-framework'); ?>
 	</a>
 
 	<div class="mnco-site">
@@ -65,7 +65,7 @@ $right_items = array_slice($primary_items, 2);
 
 				<a class="mnco-site-brand"
 					href="<?php echo esc_url(home_url('/')); ?>"
-					aria-label="<?php esc_attr_e('Meybell & Co. — Home', 'meybell'); ?>">
+					aria-label="<?php esc_attr_e('Meybell & Co. — Home', 'meybell-framework'); ?>">
 					<img
 						src="https://assets.meybell.com/brand/logos/mnco-logo-full-color-cream.svg?v=2"
 						alt=""

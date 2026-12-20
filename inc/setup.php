@@ -110,10 +110,6 @@ function mnco_theme_setup()
 	add_theme_support('wp-block-styles');
 
 
-	/*
- 	* Register the theme's navigation menu locations.
- 	*/
-	mnco_register_navigation_menus();
 
 	/*
 	 * Load translations from the theme's languages directory.
