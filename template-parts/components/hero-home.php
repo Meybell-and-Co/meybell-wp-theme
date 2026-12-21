@@ -13,7 +13,7 @@ defined('ABSPATH') || exit;
 	<div class="mnco-container mnco-hero-inner">
 
 		<p class="mnco-hero-eyebrow">
-			Clarity before cleverness.
+			Beautifully practical.
 		</p>
 
 		<h1 id="mnco-hero-title" class="mnco-hero-title">
